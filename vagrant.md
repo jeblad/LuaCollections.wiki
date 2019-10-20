@@ -17,9 +17,9 @@ This extension uses [Mediawiki-Vagrant](https://www.mediawiki.org/wiki/MediaWiki
 
         ./setup.sh
 
-4. Enable the role for Katsa. This pulls inn the role for Scribunto, which pulls in additional roles.
+4. Enable the role for LuaCollections. This pulls inn the role for Scribunto, which pulls in additional roles.
 
-        vagrant roles enable katsa
+        vagrant roles enable LuaCollections
 
 5. Start the instance.
 
@@ -27,7 +27,7 @@ This extension uses [Mediawiki-Vagrant](https://www.mediawiki.org/wiki/MediaWiki
 
 6. Done.
 
-This should create a working environment with `phpmd`, `phpcs`, and `phpunit`. An actual call would be `composer unit`. See `scripts` in [composer.json](https://github.com/jeblad/Katsa/blob/master/composer.json) for all calls.
+This should create a working environment with `phpmd`, `phpcs`, and `phpunit`. An actual call would be `composer unit`. See `scripts` in [composer.json](https://github.com/jeblad/LuaCollections/blob/master/composer.json) for all calls.
 
 ## Extended setup
 
@@ -55,9 +55,9 @@ A few pages for testing can be imported in the new instance.
 
         vagrant ssh
 
-2. Go to the Katsa folder and import the pages.
+2. Go to the LuaCollections folder and import the pages.
 
-        cd /vagrant/mediawiki/extensions/Katsa
+        cd /vagrant/mediawiki/extensions/LuaCollections
         composer import
 
 3. Go to the mediawiki root, rebuild recent changes, and rebuild site stats.
